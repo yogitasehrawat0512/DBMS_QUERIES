@@ -18,7 +18,7 @@
         }
 
         pre{
-            color:rgb(95, 226, 213);
+            color:rgb(83, 182, 172);
         }
         summary{
             color:rgb(139, 174, 77);
@@ -143,6 +143,245 @@
                      
     </details>
     
+    </p>
+    <hr>
+
+
+    <!-- dml commands -->
+ <p id="program2">
+    <h2>DML(DATA MANIPULATION LANGUAGE))</h2>
+    <p>Q1)Insert a record into STUDENT table with values:
+
+SID = 101, SNAME = 'RAHUL', AGE = 20, COURSE = 'MCA'.
+</p>
+    <details>
+
+        <summary><b>QUERY:</b></summary>
+        <pre>  INSERT INTO STUDENT (SID, SNAME, AGE, COURSE)
+VALUES (101, 'RAHUL', 20, 'MCA');</pre>
+
+
+    </details>
+    <p>Q2)Display EMPNO, ENAME, and SAL of all employees.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>   INSERT INTO EMPLOYEE (EID, ENAME, SALARY, DEPTNO)
+VALUES (201, 'ANITA', 45000, 10);</pre>
+
+
+    </details>
+    <p>Q3)Insert a new department into DEPT table; DEPTNO = 50, DNAME = 'TRAINING', LOC = 'DELHI'.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>   INSERT INTO DEPT (DEPTNO, DNAME, LOC)
+VALUES (50, 'TRAINING', 'DELHI');</pre>
+
+
+    </details>
+
+
+    <p>4 Insert a record into BOOK table with only BOOK_ID, TITLE, and PRICE.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>   INSERT INTO BOOK (BOOK_ID, TITLE, PRICE)
+VALUES (/* enter id */, '/* enter title */', /* enter price */);</pre>
+
+
+    </details>
+
+    <p>5 
+
+Insert multiple rows into COURSE table.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>  INSERT INTO COURSE (COURSE_ID, COURSE_NAME, DURATION)
+VALUES 
+(1, 'MCA', 3),
+(2, 'BCA', 3),
+(3, 'MBA', 2);</pre>
+
+
+    </details>
+
+
+    <p>6 Insert data into EMP_COPY table from the EMP table.
+
+.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>  INSERT INTO EMP_COPY
+SELECT * FROM EMP;</pre>
+
+
+    </details>
+    <p>7 Insert employees from EMP whose salary is greater than 3000 into EMP_HIGH_SAL.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>   INSERT INTO EMP_HIGH_SAL
+SELECT * FROM EMP
+WHERE SALARY > 3000;  </pre>
+
+
+    </details>
+    <p>8 Insert employees hired after 1981 into EMP_NEW_HIRE.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>  INSERT INTO EMP_NEW_HIRE
+SELECT *
+FROM EMP
+WHERE HIRE_DATE > '1981-12-31';</pre>
+
+
+    </details>
+    <p>9 Insert department numbers and names from DEPT into a table called DEPT_BACKUP.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>   INSERT INTO DEPT_BACKUP (DEPTNO, DNAME)
+SELECT DEPTNO, DNAME
+FROM DEPT;</pre>
+
+
+    </details>
+    <p>10 Insert employee names and salaries into a table EMP_SALARY_RECORD.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>   INSERT INTO EMP_SALARY_RECORD (ENAME, SALARY)
+SELECT ENAME, SALARY
+FROM EMP;</pre>
+
+
+    </details>
+
+    </p>
+    <hr>
+    
+    <!-- DDL commands -->
+ <p id="program3">
+    <h2>DDL(DATA DEFINITION LANGUAGE))</h2>
+    <p>Q1)Create a table called STUDENT with columns: SID (NUMBER) , SNAME (VARCHAR2(30)) , AGE (NUMBER) , COURSE (VARCHAR2(20))
+
+</p>
+    <details>
+
+        <summary><b>QUERY:</b></summary>
+        <pre>  CREATE TABLE STUDENT (
+    SID NUMBER,
+    SNAME VARCHAR2(30),
+    AGE NUMBER,
+    COURSE VARCHAR2(20)
+);</pre>
+
+
+    </details>
+    <p>Q2)Create a table EMPLOYEE with columns: EID NUMBER , ENAME VARCHAR2(40) , SALARY NUMBER(8,2) , DEPTNO NUMBER
+        <details>
+        <summary><b>QUERY:</b></summary>
+        <pre> CREATE TABLE EMPLOYEE (
+    EID NUMBER,
+    ENAME VARCHAR2(40),
+    SALARY NUMBER(8,2),
+    DEPTNO NUMBER
+);</pre>
+
+
+    </details>
+    <p>Q3)Create a table DEPARTMENT with columns: DEPTNO NUMBER , DNAME VARCHAR2(30) , LOCATION VARCHAR2(30)
+        <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>  CREATE TABLE DEPARTMENT (
+    DEPTNO NUMBER,
+    DNAME VARCHAR2(30),
+    LOCATION VARCHAR2(30)
+);</pre>
+
+
+    </details>
+
+
+    <p>4 Create a table BOOK with columns: BOOK_ID NUMBER , TITLE VARCHAR2(50) , AUTHOR VARCHAR2(40) , PRICE NUMBER.
+        
+    </p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>  CREATE TABLE BOOK (
+    BOOK_ID NUMBER,
+    TITLE VARCHAR2(50),
+    AUTHOR VARCHAR2(40),
+    PRICE NUMBER
+);
+    </details>
+
+    <p>5) Create a table COURSE with columns: CID NUMBER , CNAME VARCHAR2(40) , DURATION NUMBER
+
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>  CREATE TABLE COURSE (
+    CID NUMBER,
+    CNAME VARCHAR2(40),
+    DURATION NUMBER
+);</pre>
+
+
+    </details>
+
+
+    <p>6 Create a table PROJECT with columns: PID NUMBER , PNAME VARCHAR2(50) , START_DATE DATE , END_DATE DATE</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>  CREATE TABLE PROJECT (
+    PID NUMBER,
+    PNAME VARCHAR2(50),
+    START_DATE DATE,
+    END_DATE DATE
+);</pre>
+
+
+    </details>
+    <p>7 Create a table CUSTOMER with columns: CID NUMBER , CNAME VARCHAR2(40) , CITY VARCHAR2(30) , PHONE NUMBER
+        <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>   CREATE TABLE CUSTOMER (
+    CID NUMBER,
+    CNAME VARCHAR2(40),
+    CITY VARCHAR2(30),
+    PHONE NUMBER
+);  </pre>
+
+
+    </details>
+    <p>8 Create a table SALES with columns: SALE_ID NUMBER , PRODUCT_NAME VARCHAR2(50) , QUANTITY NUMBER , PRICE NUMBER
+        <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>  CREATE TABLE SALES (
+    SALE_ID NUMBER,
+    PRODUCT_NAME VARCHAR2(50),
+    QUANTITY NUMBER,
+    PRICE NUMBER
+);</pre>
+
+
+    </details>
+    <p>9 Create a table EMP_COPY from the existing EMP table (structure only)
+        <details>
+        <summary><b>QUERY:</b></summary>
+        <pre> CREATE TABLE EMP_COPY AS
+SELECT *
+FROM EMP
+WHERE 1 = 0;</pre>
+
+
+    </details>
+    <p>10 Create a table EMP_BACKUP from EMP including data
+        <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>  CREATE TABLE EMP_BACKUP AS
+SELECT *
+FROM EMP;</pre>
+
+
+    </details>
+
     </p>
     <hr>
 
@@ -2938,7 +3177,2112 @@ END;
     
     </p>
     <hr>
-   
+
+    <p id="program17">
+    <h2> PLSQL:%TYPE AND %ROW TYPE </h2>
+    <p>Question 1 Write a PL/SQL block to fetch employee name from EMP table for empno = 7369 and display it.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_name emp.ename%TYPE;
+BEGIN
+    SELECT ename INTO v_name FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE('Employee Name: ' || v_name);
+END;
+/</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 2 Write a PL/SQL block to retrieve salary of an employee and print it.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_sal emp.sal%TYPE;
+BEGIN
+    SELECT sal INTO v_sal FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE('Salary: ' || v_sal);
+END;
+/
+ </pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+<p>Question 3  Write a PL/SQL block to fetch employee name and job using a single SELECT statement.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_name emp.ename%TYPE;
+    v_job emp.job%TYPE;
+BEGIN
+    SELECT ename, job INTO v_name, v_job FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE('Name: ' || v_name || ' Job: ' || v_job);
+END;
+/
+
+ </pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 4 Write a PL/SQL block to display department number of an employee using SELECT INTO.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre> DECLARE
+    v_dept emp.deptno%TYPE;
+BEGIN
+    SELECT deptno INTO v_dept FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE('Department No: ' || v_dept);
+END;
+/
+
+</pre>
+        <details></details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 5 Write a PL/SQL block to fetch hiredate of an employee and display it.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_date emp.hiredate%TYPE;
+BEGIN
+    SELECT hiredate INTO v_date FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE('Hire Date: ' || v_date);
+END;
+/ </pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 6
+-- Write a PL/SQL block to count total number of employees using SELECT INTO.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre> DECLARE
+    v_count NUMBER;
+BEGIN
+    SELECT COUNT(*) INTO v_count FROM emp;
+    DBMS_OUTPUT.PUT_LINE('Total Employees: ' || v_count);
+END;
+/
+</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 7 Write a PL/SQL block to declare a variable using %TYPE based on EMP.SAL and display salary.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre> DECLARE
+    v_sal emp.sal%TYPE := 2000;
+BEGIN
+    DBMS_OUTPUT.PUT_LINE('Salary: ' || v_sal);
+END;
+/</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 8 Write a PL/SQL block to declare variables for employee name and job using %TYPE.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre> DECLARE
+    v_name emp.ename%TYPE := 'SCOTT';
+    v_job emp.job%TYPE := 'ANALYST';
+BEGIN
+    DBMS_OUTPUT.PUT_LINE('Name: ' || v_name || ' Job: ' || v_job);
+END;
+/</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p> Question 9
+-- Write a PL/SQL block to fetch salary using a %TYPE variable and display it.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre> DECLARE
+    v_sal emp.sal%TYPE;
+BEGIN
+    SELECT sal INTO v_sal FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE('Salary: ' || v_sal);
+END;
+/
+</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 10
+-- Write a PL/SQL block to calculate annual salary using %TYPE variable.</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre> DECLARE
+    v_sal emp.sal%TYPE;
+    v_annual NUMBER;
+BEGIN
+    SELECT sal INTO v_sal FROM emp WHERE empno = 7369;
+    v_annual := v_sal * 12;
+    DBMS_OUTPUT.PUT_LINE('Annual Salary: ' || v_annual);
+END;
+/
+</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p> Question 11
+-- Write a PL/SQL block to update salary using %TYPE variable.
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_sal emp.sal%TYPE;
+BEGIN
+    v_sal := 3000;
+    UPDATE emp SET sal = v_sal WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE('Salary Updated');
+END;
+/
+</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 12
+-- Write a PL/SQL block to declare a variable using %TYPE for entire EMP table row.
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_emp emp%ROWTYPE;
+BEGIN
+    SELECT * INTO v_emp FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE('Name: ' || v_emp.ename);
+END;
+/
+</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details
+    ><p>Question 13 Write a PL/SQL block to declare a record using %ROWTYPE for EMP table.
+
+
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_emp emp%ROWTYPE;
+BEGIN
+    SELECT * INTO v_emp FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE(v_emp.ename || ' ' || v_emp.sal);
+END;
+/
+</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 14 Write a PL/SQL block to fetch complete employee record using SELECT INTO.
+
+
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_emp emp%ROWTYPE;
+BEGIN
+    SELECT * INTO v_emp FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE(v_emp.ename || ' ' || v_emp.job || ' ' || v_emp.sal);
+END;
+/
+</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 15 Write a PL/SQL block to display employee name, salary, and job using %ROWTYPE.
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_emp emp%ROWTYPE;
+BEGIN
+    SELECT * INTO v_emp FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE(v_emp.ename || ' ' || v_emp.job || ' ' || v_emp.sal);
+END;
+/</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details> 
+    <p>Question 16 Write a PL/SQL block to update salary using %ROWTYPE variable.
+
+
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre> DECLARE
+    v_emp emp%ROWTYPE;
+BEGIN
+    SELECT * INTO v_emp FROM emp WHERE empno = 7369;
+    v_emp.sal := v_emp.sal + 500;
+    UPDATE emp SET sal = v_emp.sal WHERE empno = 7369;
+END;
+/</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 17 Write a PL/SQL block to insert a record using %ROWTYPE.
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_emp emp%ROWTYPE;
+BEGIN
+    v_emp.empno := 9999;
+    v_emp.ename := 'TEST';
+    v_emp.job := 'CLERK';
+    v_emp.sal := 1000;
+
+    INSERT INTO emp(empno, ename, job, sal)
+    VALUES (v_emp.empno, v_emp.ename, v_emp.job, v_emp.sal);
+END;
+/</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details> 
+    <p>Question 18
+-- Write a PL/SQL block to fetch employee details based on empno using SELECT INTO.
+
+
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_name emp.ename%TYPE;
+BEGIN
+    SELECT ename INTO v_name FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE(v_name);
+END;
+/
+</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+    <p>Question 19 Write a PL/SQL block using SELECT INTO and multiple variables together.
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_name emp.ename%TYPE;
+    v_sal emp.sal%TYPE;
+BEGIN
+    SELECT ename, sal INTO v_name, v_sal FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE(v_name || ' ' || v_sal);
+END;
+/
+</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details> 
+    <p>Question 20 Write a PL/SQL block to fetch employee details using %ROWTYPE and display all columns.
+
+</p>
+    <details>
+        <summary><b>QUERY:</b></summary>
+        <pre>DECLARE
+    v_emp emp%ROWTYPE;
+BEGIN
+    SELECT * INTO v_emp FROM emp WHERE empno = 7369;
+    DBMS_OUTPUT.PUT_LINE(v_emp.ename || ' ' || v_emp.job || ' ' || v_emp.sal);
+END;
+/
+
+</pre>
+        <details>
+            <summary><b>OUTPUT</b></summary>
+            <img src="images/1.png" alt="">
+    </details></details>
+
+    </p>
+    <hr>
+
+     <p id="program18">
+    <h2>PLSQL: EXCEPTION HANDLING: BASICS, EXCEPTION VARIABLES, RAISE_APPLICATION_ERROR, USER DEFINED EXCEPTION, RE-RAISE EXCEPTION </h2>
+    <p>Q1) Write a PL/SQL block to handle ZERO_DIVIDE exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+a NUMBER := 10;
+b NUMBER := 0;
+c NUMBER;
+BEGIN
+c := a / b;
+DBMS_OUTPUT.PUT_LINE(c);
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Division by zero error');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Division by zero error</p></details>
+</details>
+
+<p>Q2) Write a PL/SQL block to handle NO_DATA_FOUND exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+v_name VARCHAR2(50);
+BEGIN
+SELECT ename INTO v_name FROM emp WHERE empno = 9999;
+DBMS_OUTPUT.PUT_LINE(v_name);
+EXCEPTION
+WHEN NO_DATA_FOUND THEN
+DBMS_OUTPUT.PUT_LINE('No record found');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>No record found</p></details>
+</details>
+
+<p>Q3) Write a PL/SQL block to handle TOO_MANY_ROWS exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+v_name VARCHAR2(50);
+BEGIN
+SELECT ename INTO v_name FROM emp WHERE deptno = 10;
+DBMS_OUTPUT.PUT_LINE(v_name);
+EXCEPTION
+WHEN TOO_MANY_ROWS THEN
+DBMS_OUTPUT.PUT_LINE('Too many rows returned');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Too many rows returned</p></details>
+</details>
+
+<p>Q4) Write a PL/SQL block using WHEN OTHERS.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Some error occurred');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Some error occurred</p></details>
+</details>
+
+<p>Q5) Write a PL/SQL block using user-defined exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+e_invalid EXCEPTION;
+num NUMBER := -5;
+BEGIN
+IF num < 0 THEN
+RAISE e_invalid;
+END IF;
+EXCEPTION
+WHEN e_invalid THEN
+DBMS_OUTPUT.PUT_LINE('Invalid number');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Invalid number</p></details>
+</details>
+
+<p>Q6) Write a PL/SQL block using RAISE statement.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+e_error EXCEPTION;
+BEGIN
+RAISE e_error;
+EXCEPTION
+WHEN e_error THEN
+DBMS_OUTPUT.PUT_LINE('Exception raised manually');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Exception raised manually</p></details>
+</details>
+
+<p>Q7) Write a PL/SQL block to handle VALUE_ERROR exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+num NUMBER;
+BEGIN
+num := 'ABC';
+EXCEPTION
+WHEN VALUE_ERROR THEN
+DBMS_OUTPUT.PUT_LINE('Invalid data type');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Invalid data type</p></details>
+</details>
+
+<p>Q8) Write a PL/SQL block to handle INVALID_NUMBER exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+num NUMBER;
+BEGIN
+num := TO_NUMBER('XYZ');
+EXCEPTION
+WHEN INVALID_NUMBER THEN
+DBMS_OUTPUT.PUT_LINE('Invalid number format');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Invalid number format</p></details>
+</details>
+
+<p>Q9) Write a PL/SQL block using multiple exceptions.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+a NUMBER := 10;
+b NUMBER := 0;
+c NUMBER;
+BEGIN
+c := a / b;
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Divide by zero');
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Other error');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Divide by zero</p></details>
+</details>
+
+<p>Q10) Write a PL/SQL block to display SQLERRM.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-01476: divisor is equal to zero</p></details>
+</details>
+
+<p>Q11) Write a PL/SQL block to display SQLCODE.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLCODE);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>-1476</p></details>
+</details>
+
+<p>Q12) Write a PL/SQL block with nested exception handling.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Inner exception');
+END;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Inner exception</p></details>
+</details>
+
+<p>Q13) Write a PL/SQL block raising exception explicitly.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+e EXCEPTION;
+BEGIN
+RAISE e;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Explicit exception');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Explicit exception</p></details>
+</details>
+
+<p>Q14) Write a PL/SQL block to handle numeric error.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+n NUMBER;
+BEGIN
+n := TO_NUMBER('ABC');
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Numeric error');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Numeric error</p></details>
+</details>
+
+<p>Q15) Write a PL/SQL block to handle login denied (simulation).</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+RAISE_APPLICATION_ERROR(-20001, 'Login denied');
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20001: Login denied</p></details>
+</details>
+
+<p>Q16) Write a PL/SQL block using exception with IF condition.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+n NUMBER := -1;
+e EXCEPTION;
+BEGIN
+IF n < 0 THEN
+RAISE e;
+END IF;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Negative number');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Negative number</p></details>
+</details>
+
+<p>Q17) Write a PL/SQL block with multiple exception handlers.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Zero error');
+WHEN VALUE_ERROR THEN
+DBMS_OUTPUT.PUT_LINE('Value error');
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Other');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Zero error</p></details>
+</details>
+
+<p>Q18) Write a PL/SQL block handling null value error.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+n NUMBER;
+BEGIN
+n := NULL;
+IF n IS NULL THEN
+RAISE VALUE_ERROR;
+END IF;
+EXCEPTION
+WHEN VALUE_ERROR THEN
+DBMS_OUTPUT.PUT_LINE('Null value error');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Null value error</p></details>
+</details>
+
+<p>Q19) Write a PL/SQL block using exception in loop.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+FOR i IN 1..3 LOOP
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/(i-2));
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Error at i='||i);
+END;
+END LOOP;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Error at i=2</p></details>
+</details>
+
+<p>Q20) Write a PL/SQL block using default exception handling.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Default handler executed');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Default handler executed</p></details>
+</details>
+
+<p>Q21) Write a PL/SQL block to display SQLERRM.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-01476: divisor is equal to zero</p></details>
+</details>
+
+<p>Q22) Write a PL/SQL block to display SQLCODE.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLCODE);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>-1476</p></details>
+</details>
+
+<p>Q23) Write a PL/SQL block displaying both SQLCODE and SQLERRM.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Code: ' || SQLCODE);
+DBMS_OUTPUT.PUT_LINE('Message: ' || SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Code: -1476<br>Message: ORA-01476: divisor is equal to zero</p></details>
+</details>
+
+<p>Q24) Write a PL/SQL block storing SQLERRM into a variable.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+err_msg VARCHAR2(200);
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+err_msg := SQLERRM;
+DBMS_OUTPUT.PUT_LINE(err_msg);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-01476: divisor is equal to zero</p></details>
+</details>
+
+<p>Q25) Write a PL/SQL block storing SQLCODE into a variable.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+err_code NUMBER;
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+err_code := SQLCODE;
+DBMS_OUTPUT.PUT_LINE(err_code);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>-1476</p></details>
+</details>
+
+<p>Q26) Write a PL/SQL block using SQLERRM with user-defined exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+e EXCEPTION;
+BEGIN
+RAISE e;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>User-Defined Exception</p></details>
+</details>
+
+<p>Q27) Write a PL/SQL block printing SQLCODE and SQLERRM in one line.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLCODE || ' - ' || SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>-1476 - ORA-01476: divisor is equal to zero</p></details>
+</details>
+
+<p>Q28) Write a PL/SQL block handling NO_DATA_FOUND with SQLERRM.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+v_name VARCHAR2(50);
+BEGIN
+SELECT ename INTO v_name FROM emp WHERE empno = 9999;
+EXCEPTION
+WHEN NO_DATA_FOUND THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-01403: no data found</p></details>
+</details>
+
+<p>Q29) Write a PL/SQL block handling TOO_MANY_ROWS with SQLCODE.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+v_name VARCHAR2(50);
+BEGIN
+SELECT ename INTO v_name FROM emp WHERE deptno = 10;
+EXCEPTION
+WHEN TOO_MANY_ROWS THEN
+DBMS_OUTPUT.PUT_LINE(SQLCODE);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>-1422</p></details>
+</details>
+
+<p>Q30) Write a PL/SQL block using SQLERRM in nested block.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-01476: divisor is equal to zero</p></details>
+</details>
+
+<p>Q31) Write a PL/SQL block using SQLCODE inside IF condition.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+IF SQLCODE = -1476 THEN
+DBMS_OUTPUT.PUT_LINE('Divide by zero detected');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Divide by zero detected</p></details>
+</details>
+
+<p>Q32) Write a PL/SQL block using SQLERRM in IF condition.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+IF SQLERRM LIKE '%zero%' THEN
+DBMS_OUTPUT.PUT_LINE('Zero error found');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Zero error found</p></details>
+</details>
+
+<p>Q33) Write a PL/SQL block logging SQLCODE and SQLERRM.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+code NUMBER;
+msg VARCHAR2(200);
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+code := SQLCODE;
+msg := SQLERRM;
+DBMS_OUTPUT.PUT_LINE('Error ' || code || ': ' || msg);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Error -1476: ORA-01476: divisor is equal to zero</p></details>
+</details>
+
+<p>Q34) Write a PL/SQL block displaying custom message with SQLERRM.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Error occurred: ' || SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Error occurred: ORA-01476: divisor is equal to zero</p></details>
+</details>
+
+<p>Q35) Write a PL/SQL block using SQLCODE in loop.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+FOR i IN 1..3 LOOP
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/(i-2));
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Error code: ' || SQLCODE);
+END;
+END LOOP;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Error code: -1476</p></details>
+</details>
+
+<p>Q36) Write a PL/SQL block using SQLERRM in loop.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+FOR i IN 1..3 LOOP
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/(i-2));
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+END LOOP;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-01476: divisor is equal to zero</p></details>
+</details>
+
+<p>Q37) Write a PL/SQL block combining SQLCODE and SQLERRM.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('['||SQLCODE||'] '||SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>[-1476] ORA-01476: divisor is equal to zero</p></details>
+</details>
+
+<p>Q38) Write a PL/SQL block using SQLERRM with RAISE_APPLICATION_ERROR.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+RAISE_APPLICATION_ERROR(-20002,'Custom error');
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20002: Custom error</p></details>
+</details>
+
+<p>Q39) Write a PL/SQL block checking SQLCODE value.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+IF SQLCODE < 0 THEN
+DBMS_OUTPUT.PUT_LINE('Negative error code');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Negative error code</p></details>
+</details>
+
+<p>Q40) Write a PL/SQL block printing SQLERRM length.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+msg VARCHAR2(200);
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+msg := SQLERRM;
+DBMS_OUTPUT.PUT_LINE('Length: ' || LENGTH(msg));
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Length: 44</p></details>
+</details>
+
+
+<p>41) Write a PL/SQL block using RAISE_APPLICATION_ERROR.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+RAISE_APPLICATION_ERROR(-20001, 'Custom error occurred');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20001: Custom error occurred</p></details>
+</details>
+
+<p>42) Raise error when number is negative.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+n NUMBER := -5;
+BEGIN
+IF n < 0 THEN
+RAISE_APPLICATION_ERROR(-20002, 'Negative number not allowed');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20002: Negative number not allowed</p></details>
+</details>
+
+<p>43) Raise error when salary is less than 1000.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+sal NUMBER := 500;
+BEGIN
+IF sal < 1000 THEN
+RAISE_APPLICATION_ERROR(-20003, 'Salary too low');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20003: Salary too low</p></details>
+</details>
+
+<p>44) Raise error if division by zero is attempted.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+a NUMBER := 10;
+b NUMBER := 0;
+BEGIN
+IF b = 0 THEN
+RAISE_APPLICATION_ERROR(-20004, 'Cannot divide by zero');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20004: Cannot divide by zero</p></details>
+</details>
+
+<p>45) Raise error for invalid age.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+age NUMBER := 15;
+BEGIN
+IF age < 18 THEN
+RAISE_APPLICATION_ERROR(-20005, 'Age must be 18+');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20005: Age must be 18+</p></details>
+</details>
+
+<p>46) Handle RAISE_APPLICATION_ERROR using exception block.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+RAISE_APPLICATION_ERROR(-20006, 'Handled error');
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20006: Handled error</p></details>
+</details>
+
+<p>47) Raise error if string is NULL.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+name VARCHAR2(20);
+BEGIN
+IF name IS NULL THEN
+RAISE_APPLICATION_ERROR(-20007, 'Name cannot be NULL');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20007: Name cannot be NULL</p></details>
+</details>
+
+<p>48) Raise error if number is greater than 100.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+n NUMBER := 150;
+BEGIN
+IF n > 100 THEN
+RAISE_APPLICATION_ERROR(-20008, 'Number too large');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20008: Number too large</p></details>
+</details>
+
+<p>49) Raise error inside loop.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+FOR i IN 1..5 LOOP
+IF i = 3 THEN
+RAISE_APPLICATION_ERROR(-20009, 'Error at i=3');
+END IF;
+END LOOP;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20009: Error at i=3</p></details>
+</details>
+
+<p>Q50) Raise error with dynamic message.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+n NUMBER := 50;
+BEGIN
+RAISE_APPLICATION_ERROR(-20010, 'Value is ' || n);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20010: Value is 50</p></details>
+</details>
+
+<p>51) Raise error for invalid department.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+dept NUMBER := 99;
+BEGIN
+IF dept NOT IN (10,20,30) THEN
+RAISE_APPLICATION_ERROR(-20011, 'Invalid department');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20011: Invalid department</p></details>
+</details>
+
+<p>Q52) Raise error if employee not found.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+v_count NUMBER;
+BEGIN
+SELECT COUNT(*) INTO v_count FROM emp WHERE empno = 9999;
+IF v_count = 0 THEN
+RAISE_APPLICATION_ERROR(-20012, 'Employee not found');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20012: Employee not found</p></details>
+</details>
+
+<p>53) Raise error for duplicate value.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+v NUMBER := 1;
+BEGIN
+IF v = 1 THEN
+RAISE_APPLICATION_ERROR(-20013, 'Duplicate value');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20013: Duplicate value</p></details>
+</details>
+
+<p>Q54) Raise error if string length exceeds limit.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+txt VARCHAR2(10) := 'HELLOWORLD123';
+BEGIN
+IF LENGTH(txt) > 10 THEN
+RAISE_APPLICATION_ERROR(-20014, 'Text too long');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20014: Text too long</p></details>
+</details>
+
+<p>55) Raise error using procedure.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>CREATE OR REPLACE PROCEDURE test_err IS
+BEGIN
+RAISE_APPLICATION_ERROR(-20015, 'Error in procedure');
+END;
+/
+BEGIN
+test_err;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20015: Error in procedure</p></details>
+</details>
+
+<p>Q56) Raise error if date is in past.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+d DATE := SYSDATE - 1;
+BEGIN
+IF d < SYSDATE THEN
+RAISE_APPLICATION_ERROR(-20016, 'Past date not allowed');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20016: Past date not allowed</p></details>
+</details>
+
+<p>Q57) Raise error for invalid input.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+input NUMBER := NULL;
+BEGIN
+IF input IS NULL THEN
+RAISE_APPLICATION_ERROR(-20017, 'Invalid input');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20017: Invalid input</p></details>
+</details>
+
+<p>Q58) Raise error using CASE statement.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+n NUMBER := 0;
+BEGIN
+CASE
+WHEN n = 0 THEN
+RAISE_APPLICATION_ERROR(-20018, 'Zero not allowed');
+END CASE;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20018: Zero not allowed</p></details>
+</details>
+
+<p>Q59) Raise error in nested block.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+RAISE_APPLICATION_ERROR(-20019, 'Inner block error');
+END;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20019: Inner block error</p></details>
+</details>
+
+<p>Q60) Raise error with custom validation.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+marks NUMBER := 35;
+BEGIN
+IF marks < 40 THEN
+RAISE_APPLICATION_ERROR(-20020, 'Failed');
+END IF;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-20020: Failed</p></details>
+</details>
+
+<p>Q61) Write a PL/SQL block using user-defined exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+e EXCEPTION;
+BEGIN
+RAISE e;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('User-defined exception raised');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>User-defined exception raised</p></details>
+</details>
+
+<p>Q62) Raise user-defined exception when number is negative.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+n NUMBER := -5;
+e_neg EXCEPTION;
+BEGIN
+IF n < 0 THEN
+RAISE e_neg;
+END IF;
+EXCEPTION
+WHEN e_neg THEN
+DBMS_OUTPUT.PUT_LINE('Negative number not allowed');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Negative number not allowed</p></details>
+</details>
+
+<p>Q63) Raise user-defined exception for invalid age.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+age NUMBER := 16;
+e_age EXCEPTION;
+BEGIN
+IF age < 18 THEN
+RAISE e_age;
+END IF;
+EXCEPTION
+WHEN e_age THEN
+DBMS_OUTPUT.PUT_LINE('Age must be 18+');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Age must be 18+</p></details>
+</details>
+
+<p>Q64) Raise user-defined exception for salary check.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+sal NUMBER := 500;
+e_sal EXCEPTION;
+BEGIN
+IF sal < 1000 THEN
+RAISE e_sal;
+END IF;
+EXCEPTION
+WHEN e_sal THEN
+DBMS_OUTPUT.PUT_LINE('Salary too low');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Salary too low</p></details>
+</details>
+
+<p>Q65) Raise user-defined exception for null value.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+name VARCHAR2(20);
+e_null EXCEPTION;
+BEGIN
+IF name IS NULL THEN
+RAISE e_null;
+END IF;
+EXCEPTION
+WHEN e_null THEN
+DBMS_OUTPUT.PUT_LINE('Name cannot be null');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Name cannot be null</p></details>
+</details>
+
+<p>Q66) Raise user-defined exception inside loop.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+e EXCEPTION;
+BEGIN
+FOR i IN 1..5 LOOP
+IF i = 3 THEN
+RAISE e;
+END IF;
+END LOOP;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Error at i=3');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Error at i=3</p></details>
+</details>
+
+<p>Q67) Handle multiple user-defined exceptions.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+e1 EXCEPTION;
+e2 EXCEPTION;
+n NUMBER := 0;
+BEGIN
+IF n = 0 THEN
+RAISE e1;
+ELSE
+RAISE e2;
+END IF;
+EXCEPTION
+WHEN e1 THEN
+DBMS_OUTPUT.PUT_LINE('Zero value');
+WHEN e2 THEN
+DBMS_OUTPUT.PUT_LINE('Other value');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Zero value</p></details>
+</details>
+
+<p>Q68) Raise exception using IF condition.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+e EXCEPTION;
+n NUMBER := 10;
+BEGIN
+IF n > 5 THEN
+RAISE e;
+END IF;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Number greater than 5');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Number greater than 5</p></details>
+</details>
+
+<p>Q69) Raise exception in nested block.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+e EXCEPTION;
+BEGIN
+BEGIN
+RAISE e;
+END;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Inner block exception');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Inner block exception</p></details>
+</details>
+
+<p>Q70) Raise exception with procedure.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>CREATE OR REPLACE PROCEDURE test_proc IS
+e EXCEPTION;
+BEGIN
+RAISE e;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Procedure exception');
+END;
+/
+BEGIN
+test_proc;
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Procedure exception</p></details>
+</details>
+
+<p>Q71) Raise exception for invalid department.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+dept NUMBER := 99;
+e EXCEPTION;
+BEGIN
+IF dept NOT IN (10,20,30) THEN
+RAISE e;
+END IF;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Invalid department');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Invalid department</p></details>
+</details>
+
+<p>Q72) Raise exception for string length.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+txt VARCHAR2(10) := 'HELLOWORLD123';
+e EXCEPTION;
+BEGIN
+IF LENGTH(txt) > 10 THEN
+RAISE e;
+END IF;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Text too long');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Text too long</p></details>
+</details>
+
+<p>Q73) Raise exception for duplicate value.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+v NUMBER := 1;
+e EXCEPTION;
+BEGIN
+IF v = 1 THEN
+RAISE e;
+END IF;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Duplicate value');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Duplicate value</p></details>
+</details>
+
+<p>Q74) Raise exception using CASE.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+n NUMBER := 0;
+e EXCEPTION;
+BEGIN
+CASE
+WHEN n = 0 THEN
+RAISE e;
+END CASE;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Zero not allowed');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Zero not allowed</p></details>
+</details>
+
+<p>Q75) Raise exception for past date.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+d DATE := SYSDATE - 1;
+e EXCEPTION;
+BEGIN
+IF d < SYSDATE THEN
+RAISE e;
+END IF;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Past date not allowed');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Past date not allowed</p></details>
+</details>
+
+<p>Q76) Raise exception for null input.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+input NUMBER;
+e EXCEPTION;
+BEGIN
+IF input IS NULL THEN
+RAISE e;
+END IF;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Invalid input');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Invalid input</p></details>
+</details>
+
+<p>Q77) Raise exception for failed marks.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+marks NUMBER := 35;
+e EXCEPTION;
+BEGIN
+IF marks < 40 THEN
+RAISE e;
+END IF;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Failed');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Failed</p></details>
+</details>
+
+<p>Q78) Raise exception for invalid login.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+user_name VARCHAR2(20) := 'wrong';
+e EXCEPTION;
+BEGIN
+IF user_name <> 'admin' THEN
+RAISE e;
+END IF;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Invalid login');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Invalid login</p></details>
+</details>
+
+<p>Q79) Raise exception in function.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>CREATE OR REPLACE FUNCTION test_fun RETURN NUMBER IS
+e EXCEPTION;
+BEGIN
+RAISE e;
+RETURN 1;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Function error');
+RETURN 0;
+END;
+/
+BEGIN
+DBMS_OUTPUT.PUT_LINE(test_fun);
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Function error<br>0</p></details>
+</details>
+
+<p>Q80) Raise exception with custom validation.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+n NUMBER := 101;
+e EXCEPTION;
+BEGIN
+IF n > 100 THEN
+RAISE e;
+END IF;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Value exceeds limit');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Value exceeds limit</p></details>
+</details>
+
+<p>Q91) Write a PL/SQL block demonstrating re-raise of exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Handled partially');
+RAISE;
+END;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Re-raised exception handled');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Handled partially<br>Re-raised exception handled</p></details>
+</details>
+
+<p>Q92) Re-raise exception after logging message.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Logging error');
+RAISE;
+END;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Final handler');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Logging error<br>Final handler</p></details>
+</details>
+
+<p>Q93) Re-raise ZERO_DIVIDE exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Divide by zero');
+RAISE;
+END;
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Handled again');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Divide by zero<br>Handled again</p></details>
+</details>
+
+<p>Q94) Re-raise exception using nested blocks.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+RAISE VALUE_ERROR;
+EXCEPTION
+WHEN VALUE_ERROR THEN
+DBMS_OUTPUT.PUT_LINE('Inner block');
+RAISE;
+END;
+EXCEPTION
+WHEN VALUE_ERROR THEN
+DBMS_OUTPUT.PUT_LINE('Outer block');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Inner block<br>Outer block</p></details>
+</details>
+
+<p>Q95) Re-raise exception with SQLERRM display.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLERRM);
+RAISE;
+END;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Handled outside');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>ORA-01476: divisor is equal to zero<br>Handled outside</p></details>
+</details>
+
+<p>Q96) Re-raise user-defined exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>DECLARE
+e EXCEPTION;
+BEGIN
+BEGIN
+RAISE e;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Inner user exception');
+RAISE;
+END;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Outer user exception');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Inner user exception<br>Outer user exception</p></details>
+</details>
+
+<p>Q97) Re-raise exception after condition check.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+IF SQLCODE = -1476 THEN
+DBMS_OUTPUT.PUT_LINE('Zero error detected');
+END IF;
+RAISE;
+END;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Outer handled');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Zero error detected<br>Outer handled</p></details>
+</details>
+
+<p>Q98) Re-raise exception inside loop.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+FOR i IN 1..3 LOOP
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/(i-2));
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Error at i='||i);
+RAISE;
+END;
+END LOOP;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Loop stopped');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Error at i=2<br>Loop stopped</p></details>
+</details>
+
+<p>Q99) Re-raise exception with custom message.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+RAISE_APPLICATION_ERROR(-20001,'Custom error');
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Inner handled');
+RAISE;
+END;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Outer handled');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Inner handled<br>Outer handled</p></details>
+</details>
+
+<p>Q100) Re-raise exception in procedure.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>CREATE OR REPLACE PROCEDURE test_proc IS
+BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Inside procedure');
+RAISE;
+END;
+END;
+/
+BEGIN
+test_proc;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Outside procedure');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Inside procedure<br>Outside procedure</p></details>
+</details>
+
+<p>Q101) Re-raise VALUE_ERROR exception.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+RAISE VALUE_ERROR;
+EXCEPTION
+WHEN VALUE_ERROR THEN
+DBMS_OUTPUT.PUT_LINE('Inner value error');
+RAISE;
+END;
+EXCEPTION
+WHEN VALUE_ERROR THEN
+DBMS_OUTPUT.PUT_LINE('Outer value error');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Inner value error<br>Outer value error</p></details>
+</details>
+
+<p>Q102) Re-raise exception with SQLCODE.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE(SQLCODE);
+RAISE;
+END;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Handled outside');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>-1476<br>Handled outside</p></details>
+</details>
+
+<p>Q103) Re-raise exception in function.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>CREATE OR REPLACE FUNCTION test_fun RETURN NUMBER IS
+BEGIN
+BEGIN
+RAISE ZERO_DIVIDE;
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Inner function');
+RAISE;
+END;
+RETURN 1;
+END;
+/
+BEGIN
+test_fun;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Outer function');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Inner function<br>Outer function</p></details>
+</details>
+
+<p>Q104) Re-raise exception using multiple handlers.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+RAISE NO_DATA_FOUND;
+EXCEPTION
+WHEN NO_DATA_FOUND THEN
+DBMS_OUTPUT.PUT_LINE('Inner no data');
+RAISE;
+END;
+EXCEPTION
+WHEN NO_DATA_FOUND THEN
+DBMS_OUTPUT.PUT_LINE('Outer no data');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Inner no data<br>Outer no data</p></details>
+</details>
+
+<p>Q105) Re-raise exception with nested IF.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+IF SQLCODE = -1476 THEN
+DBMS_OUTPUT.PUT_LINE('Detected');
+END IF;
+RAISE;
+END;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Final handler');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Detected<br>Final handler</p></details>
+</details>
+
+<p>Q106) Re-raise exception with message before raising.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+RAISE VALUE_ERROR;
+EXCEPTION
+WHEN VALUE_ERROR THEN
+DBMS_OUTPUT.PUT_LINE('Before re-raise');
+RAISE;
+END;
+EXCEPTION
+WHEN VALUE_ERROR THEN
+DBMS_OUTPUT.PUT_LINE('After re-raise');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Before re-raise<br>After re-raise</p></details>
+</details>
+
+<p>Q107) Re-raise exception in multiple nested blocks.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+BEGIN
+RAISE ZERO_DIVIDE;
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Level 1');
+RAISE;
+END;
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Level 2');
+RAISE;
+END;
+EXCEPTION
+WHEN ZERO_DIVIDE THEN
+DBMS_OUTPUT.PUT_LINE('Level 3');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Level 1<br>Level 2<br>Level 3</p></details>
+</details>
+
+<p>Q108) Re-raise exception after logging SQLERRM.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Error: '||SQLERRM);
+RAISE;
+END;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Handled outside');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Error: ORA-01476: divisor is equal to zero<br>Handled outside</p></details>
+</details>
+
+<p>Q109) Re-raise user exception in procedure.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>CREATE OR REPLACE PROCEDURE test2 IS
+e EXCEPTION;
+BEGIN
+BEGIN
+RAISE e;
+EXCEPTION
+WHEN e THEN
+DBMS_OUTPUT.PUT_LINE('Proc inner');
+RAISE;
+END;
+END;
+/
+BEGIN
+test2;
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Proc outer');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Proc inner<br>Proc outer</p></details>
+</details>
+
+<p>Q120) Re-raise exception stopping execution.</p>
+<details>
+<summary><b>QUERY:</b></summary>
+<pre>BEGIN
+BEGIN
+DBMS_OUTPUT.PUT_LINE(10/0);
+EXCEPTION
+WHEN OTHERS THEN
+RAISE;
+END;
+DBMS_OUTPUT.PUT_LINE('This will not run');
+EXCEPTION
+WHEN OTHERS THEN
+DBMS_OUTPUT.PUT_LINE('Stopped due to error');
+END;
+/
+</pre>
+<details><summary><b>OUTPUT</b></summary><p>Stopped due to error</p></details>
+</details>
+
 
 </body>
 
